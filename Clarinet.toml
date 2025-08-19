@@ -1,0 +1,23 @@
+[project]
+name = "soil-sign-digital-fortress"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+cache_dir = "/home/runner/workspace/soil-sign-digital-fortress/./.requirements"
+boot_contracts = ["pox", "costs-v2", "bns"]
+[contracts.soil-sign-digital-fortress]
+path = "contracts/soil-sign-digital-fortress.clar"
+
+[repl]
+costs_version = 2
+parser_version = 2
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
